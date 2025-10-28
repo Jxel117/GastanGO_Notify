@@ -1,2 +1,2 @@
 # GastanGO_Notify
-Microservicio Notify
+Microservicio Notify Independiente
